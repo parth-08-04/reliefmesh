@@ -38,7 +38,7 @@ User Roles
 
 Team
 
-Developed by a team of six students for the HackWithAditya 2026 Open Innovation track.
+Developed by a team of six students for the hackathon.
 
 Project Status
 
