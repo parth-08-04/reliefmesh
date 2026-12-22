@@ -38,7 +38,7 @@ User Roles
 
 Team
 
-Developed by a team of six students for the hackathon.
+Developed by a team of students for the hackathon.
 
 Project Status
 
